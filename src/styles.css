@@ -439,3 +439,16 @@ body{background:#f6f4ef}
 .fee-card-primary .fee-price,.fee-card-primary .fee-label{color:#e6bd76}
 .club-promise,.program-note,.home-cta,.uniform-panel{background:#eee7d8;border-color:#d5c19a}
 .tax-note{margin:24px 0;color:#5b4829;font-weight:700}
+
+/* Contraste y detalles de precios */
+:root,body{background:#f6f4ef}
+.fee-card-primary h2,.fee-card-primary p,.fee-card-primary li{color:#f4f1e9}
+.fee-card-primary .fee-note{color:#e0e7f0}
+.fee-card-primary h2{margin-top:14px}
+.fee-card .fee-price,.benefit-card strong,.number,.fee-card .fee-label,.benefit-number{color:#825b22}
+.fee-card-primary .fee-price,.fee-card-primary .fee-label{color:#edc77e}
+.fee-card:not(.fee-card-primary) .button-primary{margin-top:16px}
+.fee-card:not(.fee-card-primary),.benefit-card,.team-principle-card{border-color:#dfd4bf}
+.fee-card:not(.fee-card-primary) .fee-label,.benefit-number{background:#f0e7d5}
+.page-intro .eyebrow,.benefits-heading .eyebrow{color:#805a20}
+.team-vision-card .eyebrow{color:#e6bd76}
