@@ -418,3 +418,24 @@ button.button{font-family:inherit;cursor:pointer}
 .team-vision-card,.team-philosophy{border-color:#d4ab5980}
 
 .team-principle-card .eyebrow,.team-philosophy h2 em,.team-vision-card .eyebrow{color:#d4ab59}
+
+
+/* Paleta de la academia */
+:root{--navy:#10233f;--gold:#d8ad62;--red:#aa7c32;--academy-ink:#10233f;--academy-gold:#d8ad62;background:#f6f4ef;color:#182b43}
+body{background:#f6f4ef}
+.topbar{background:#0b192e;color:#f6e5c3}
+.site-header,.site-footer,footer{background:#10233f}
+.site-header{border-color:#b58b45}
+.hero,.home-hero{background:radial-gradient(ellipse at 78% 40%,#263f61 0,transparent 46%),linear-gradient(115deg,#0b192e,#152c49)}
+.home-hero .hero-badge{border-radius:12px;overflow:hidden;outline:1px solid #b891514d}
+.eyebrow,.page-intro .eyebrow,.benefits-heading .eyebrow,.team-principle-card .eyebrow{color:#805a20}
+.hero .eyebrow,.hero h1 em,.site-header .nav-link.active,.gallery-section .eyebrow,.gallery-kicker,.team-vision-card .eyebrow,.team-philosophy .eyebrow,.team-philosophy h2 em{color:#e6bd76}
+.button-primary,.button-red{background:#d8ad62;border-color:#d8ad62;color:#10233f;box-shadow:0 6px 18px #10233f20}
+.button-primary:hover,.button-red:hover{background:#e7c385;border-color:#e7c385;color:#10233f}
+.trust{background:#d8ad62;color:#10233f}
+.text-link{color:#805a20}
+.site-nav .nav-link:hover{color:#e6bd76}
+.fee-card-primary,.team-vision-card{background:linear-gradient(145deg,#10233f,#203b5c);border-color:#a68145}
+.fee-card-primary .fee-price,.fee-card-primary .fee-label{color:#e6bd76}
+.club-promise,.program-note,.home-cta,.uniform-panel{background:#eee7d8;border-color:#d5c19a}
+.tax-note{margin:24px 0;color:#5b4829;font-weight:700}
