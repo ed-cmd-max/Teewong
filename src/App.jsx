@@ -28,12 +28,12 @@ const schedules = [
   { level: 'Adultos · horario especial', age: 'Adultos', days: '3 días por semana', kind: 'adult', times: [['Noche', '19:00 – 20:00']] },
 ];
 
-const whatsappUrl = 'https://wa.me/593997984504?text=Hola%2C%20quisiera%20informaci%C3%B3n%20del%20Club%20Taewoong.';
+const whatsappUrl = 'https://wa.me/593997984504?text=Hola%2C%20quisiera%20informaci%C3%B3n%20del%20Club%20HIM-DO ACADEMY.';
 const instagramUrl = 'https://www.instagram.com/tae.woong2024/';
 const matrixAddress = 'N71C San José del Condado OE4-374, local 2';
 const matrixMapUrl = 'https://www.google.com/maps/search/?api=1&query=N71C+San+Jose+del+Condado+OE4-374+local+2+Quito';
 const pomasquiMapUrl = 'https://maps.app.goo.gl/dG8jZ2cRKmvSAYSr9';
-const localGalleryImages = Object.entries(import.meta.glob('../fotos/*.jfif', { eager: true, query: '?url', import: 'default' })).sort(([first], [second]) => first.localeCompare(second)).map(([path, src], index) => ({ src, alt: 'Actividad de Taekwondo en Club Taewoong, foto ' + (index + 1) }));
+const localGalleryImages = Object.entries(import.meta.glob('../fotos/*.jfif', { eager: true, query: '?url', import: 'default' })).sort(([first], [second]) => first.localeCompare(second)).map(([path, src], index) => ({ src, alt: 'Actividad de Taekwondo en Club HIM-DO ACADEMY, foto ' + (index + 1) }));
 
 const experiencePoints = ['Conocer el dojang y al instructor.', 'Integrarse al grupo de su edad y nivel.', 'Experimentar una clase real de Taekwondo.', 'Conocer nuestra metodología y nuestros valores.'];
 const enrollmentIncludes = ['Registro del estudiante.', 'Organización de su ficha deportiva.', 'Ingreso formal al programa de entrenamiento.', 'Orientación inicial a padres y representantes.'];
@@ -44,7 +44,7 @@ function Header({ current, onEnroll }) {
   return <>
     <div className="topbar"><span>📍 Matriz: El Condado · Sucursal: Pomasqui</span><span>Clase de experiencia · $2</span></div>
     <header className="site-header">
-      <a className="brand" href="./index.html" aria-label="TAE WOONG, inicio"><img className="brand-logo" src="/taekwondo-logo.png" alt="Logo de TAE WOONG" /><span className="brand-copy"><strong>TAE WOONG</strong><small>Club especializado formativo<br />de Taekwondo</small></span></a>
+      <a className="brand" href="./index.html" aria-label="HIM-DO ACADEMY, inicio"><img className="brand-logo" src="/him-do-academy.png" alt="Logo de HIM-DO ACADEMY" /><span className="brand-copy"><strong>HIM-DO ACADEMY</strong><small>Club especializado formativo<br />de Taekwondo</small></span></a>
       <button className="menu-toggle" type="button" aria-expanded={menuOpen} aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? '×' : '☰'}<span>Menú</span></button>
       <nav className={menuOpen ? 'site-nav nav-open' : 'site-nav'} aria-label="Navegación principal">
         {navigation.map(([label, href, key]) => <a key={key} className={current === key ? 'nav-link active' : 'nav-link'} href={href}>{label}</a>)}
@@ -55,7 +55,7 @@ function Header({ current, onEnroll }) {
 }
 
 function Footer() {
-  return <footer className="site-footer"><span>© 2026 TAE WOONG · Club Especializado Formativo de Taekwondo</span><a href="./politicas.html">Privacidad y uso de imagen</a><a href="./aula.html">Aula virtual</a><a href={instagramUrl} target="_blank" rel="noreferrer">Instagram</a><a href={whatsappUrl} target="_blank" rel="noreferrer">WhatsApp</a><span>Formación · Disciplina · Valores · Superación</span></footer>;
+  return <footer className="site-footer"><span>© 2026 HIM-DO ACADEMY · Club Especializado Formativo de Taekwondo</span><a href="./politicas.html">Privacidad y uso de imagen</a><a href="./aula.html">Aula virtual</a><a href={instagramUrl} target="_blank" rel="noreferrer">Instagram</a><a href={whatsappUrl} target="_blank" rel="noreferrer">WhatsApp</a><span>Formación · Disciplina · Valores · Superación</span></footer>;
 }
 
 function PageIntro({ eyebrow, title, text }) {
@@ -82,7 +82,7 @@ function GallerySection() {
       if (!active || !data?.length) return;
       const uploaded = data.map((photo) => ({
         src: supabase.storage.from('gallery-photos').getPublicUrl(photo.storage_path).data.publicUrl,
-        alt: photo.caption || 'Fotografía de actividades del Club Taewoong',
+        alt: photo.caption || 'Fotografía de actividades del Club HIM-DO ACADEMY',
       }));
       setGalleryImages([...uploaded, ...localGalleryImages]);
     });
@@ -115,7 +115,7 @@ function GallerySection() {
   return <section className="gallery-section" id="galeria">
     <div className="gallery-heading">
       <div><div className="eyebrow">La vida en el dojang</div><h2>Crece en cada movimiento.</h2><p>Entrenamientos, compañerismo y pequeños logros que construyen grandes caminos.</p></div>
-      <div className="gallery-heading-mark"><span>TAEWOONG</span><strong>{imageCount}</strong><small>momentos<br />para recordar</small></div>
+      <div className="gallery-heading-mark"><span>HIM-DO ACADEMY</span><strong>{imageCount}</strong><small>momentos<br />para recordar</small></div>
     </div>
     <div className="gallery-layout">
       <div className="gallery-stage">
@@ -142,7 +142,7 @@ function GallerySection() {
 }
 function EnrollmentModal({ onClose }) {
   const [accepted, setAccepted] = useState(false);
-  const enrollmentMessage = 'Hola, he leído y acepto los términos y condiciones del Club Taewoong. Quiero continuar con el proceso de inscripción.';
+  const enrollmentMessage = 'Hola, he leído y acepto los términos y condiciones del Club HIM-DO ACADEMY. Quiero continuar con el proceso de inscripción.';
   const enrollmentUrl = 'https://wa.me/593997984504?text=' + encodeURIComponent(enrollmentMessage);
   return <div className="enrollment-backdrop" role="presentation" onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}>
     <section className="enrollment-modal" role="dialog" aria-modal="true" aria-labelledby="enrollment-title">
@@ -152,13 +152,13 @@ function EnrollmentModal({ onClose }) {
         <h3>1. Clase de experiencia</h3><p>La clase de experiencia tiene un valor de $2 y permite conocer el dojang, al instructor, el grupo correspondiente y la metodología del club. No garantiza la inscripción.</p>
         <h3>2. Matrícula y pensión</h3><p>La matrícula es de $10 y se paga una sola vez al ingresar. Si el alumno se retira por más de 6 meses, deberá matricularse nuevamente. La pensión mensual es de $30 y debe cancelarse dentro de los primeros días de cada mes.</p>
         <h3>3. Asistencia y pagos</h3><p>El proceso formativo requiere una asistencia mínima de 3 días por semana. La pensión reserva el cupo y cubre la planificación mensual; las inasistencias personales no generan descuentos ni devoluciones. Las ausencias prolongadas justificadas podrán evaluarse de manera particular.</p>
-        <h3>4. Uniformes, exámenes y actividades</h3><p>El dobok Taewoong cuesta desde $45, según calidad y talla, y la camiseta oficial cuesta $12. Los exámenes de ascenso tienen un valor independiente. Competencias, seminarios y actividades externas son voluntarios y pueden tener costos adicionales.</p>
+        <h3>4. Uniformes, exámenes y actividades</h3><p>El dobok HIM-DO ACADEMY cuesta desde $45, según calidad y talla, y la camiseta oficial cuesta $12. Los exámenes de ascenso tienen un valor independiente. Competencias, seminarios y actividades externas son voluntarios y pueden tener costos adicionales.</p>
         <h3>5. Beneficios familiares</h3><p>Los beneficios para hermanos, familiares, grupos y alumnos referidos dependen de las condiciones descritas en la página de costos y deben confirmarse con el club al momento de la inscripción.</p>
         <h3>6. Compromiso de estudiantes y familias</h3><p>La familia acompañará el proceso procurando puntualidad, asistencia constante, respeto a instructores y compañeros, cuidado del uniforme e instalaciones, y cumplimiento de las normas del club.</p>
         <h3>7. Privacidad y uso de imagen</h3><p>Los datos personales se utilizarán para fines administrativos, deportivos y de comunicación del club. La autorización para publicar imágenes es voluntaria y se solicita por separado. Para menores de edad debe decidir su padre, madre o representante legal. Aceptar estos términos no autoriza el uso de imagen.</p>
         <p>Revisa también las <a href="./costos.html" target="_blank" rel="noreferrer">condiciones y tarifas</a> y la <a href="./politicas.html" target="_blank" rel="noreferrer">política de privacidad</a>.</p>
       </div>
-      <label className="terms-accept"><input type="checkbox" checked={accepted} onChange={(event) => setAccepted(event.target.checked)} /><span>He leído y acepto los términos y condiciones de inscripción del Club Taewoong.</span></label>
+      <label className="terms-accept"><input type="checkbox" checked={accepted} onChange={(event) => setAccepted(event.target.checked)} /><span>He leído y acepto los términos y condiciones de inscripción del Club HIM-DO ACADEMY.</span></label>
       <p className="terms-separate-consent">El uso de imagen requiere una autorización independiente; esta casilla no la concede.</p>
       <div className="enrollment-actions"><button className="button button-outline-dark" type="button" onClick={onClose}>Volver</button><a className={accepted ? 'button button-primary' : 'button button-disabled'} href={accepted ? enrollmentUrl : undefined} target={accepted ? '_blank' : undefined} rel={accepted ? 'noreferrer' : undefined} aria-disabled={!accepted} onClick={(event) => { if (!accepted) event.preventDefault(); }}>Aceptar y continuar por WhatsApp</a></div>
     </section>
@@ -168,7 +168,7 @@ function HomePage({ onEnroll }) {
   return <>
     <section className="hero home-hero">
       <div className="hero-copy"><div className="eyebrow">Disciplina · Perseverancia · Integridad</div><h1>Más que un deporte,<br /><em>un estilo de vida.</em></h1><p>Taekwondo para niñas, niños, jóvenes y adultos. Aprende, mejora tu condición física y gana confianza paso a paso, en un ambiente seguro y respetuoso.</p><div className="actions"><a className="button button-primary" href="./costos.html#experiencia">Agenda tu clase de experiencia · $2</a><a className="button button-outline" href="./programas.html">Conoce los programas</a></div></div>
-      <div className="hero-badge"><img className="hero-logo" src="/taekwondo-logo-transparent.png" alt="TAE WOONG, Club Especializado Formativo de Taekwondo" /></div>
+      <div className="hero-badge"><img className="hero-logo" src="/him-do-academy.png" alt="HIM-DO ACADEMY, Club Especializado Formativo de Taekwondo" /></div>
     </section>
     <div className="trust"><span>🥋 Grupos por edad y nivel</span><span>📍 Matriz: El Condado · Sucursal: Pomasqui</span><span>⭐ Clase de experiencia · $2</span></div>
     <section className="locations-section" id="sedes"><div className="locations-heading"><div className="eyebrow">Encuéntranos en Quito</div><h2>Dos sedes, el mismo propósito.</h2><p>Elige la sede y consulta cómo llegar. Los horarios publicados corresponden a Pomasqui.</p></div><div className="locations-grid"><article className="location-card"><span className="location-kind">Matriz</span><h3>El Condado</h3><p>{matrixAddress} · Quito</p><a className="button button-outline-dark" href={matrixMapUrl} target="_blank" rel="noreferrer">Ver ubicación en Google Maps ↗</a></article><article className="location-card location-card-featured"><span className="location-kind">Sucursal</span><h3>Pomasqui</h3><p>Consulta el pin de la sucursal y encuentra la ruta en el mapa.</p><a className="button button-red" href={pomasquiMapUrl} target="_blank" rel="noreferrer">Cómo llegar a Pomasqui ↗</a></article></div><div className="locations-contact"><span>¿Tienes dudas sobre sedes, clases o inscripción?</span><div className="social-links"><a className="text-link" href={whatsappUrl} target="_blank" rel="noreferrer">Escríbenos por WhatsApp <span>→</span></a><a className="text-link" href={instagramUrl} target="_blank" rel="noreferrer">Síguenos en Instagram <span>↗</span></a></div></div></section>
@@ -179,23 +179,23 @@ function HomePage({ onEnroll }) {
 
 function ClubPage() {
   return <main className="inner-page">
-    <section className="club-page team-about-page"><PageIntro eyebrow="Team Taewoong Pomasqui" title="¿Quiénes somos?" text="Formación integral de niños, niñas, jóvenes y adultos a través del Taekwondo." />
+    <section className="club-page team-about-page"><PageIntro eyebrow="HIM-DO ACADEMY" title="¿Quiénes somos?" text="Formación integral de niños, niñas, jóvenes y adultos a través del Taekwondo." />
       <article className="team-about-card">
-        <div className="team-about-mark"><img src="/taekwondo-logo-transparent.png" alt="Logo de Taewoong Pomasqui" /></div>
+        <div className="team-about-mark"><img src="/him-do-academy.png" alt="Logo de HIM-DO ACADEMY Pomasqui" /></div>
         <div className="team-about-copy">
           <span className="eyebrow">Formación · Valores · Superación</span>
           <h2>Crecer con confianza, disciplina y perseverancia.</h2>
-          <p>Somos Team Taewoong Pomasqui, un equipo deportivo comprometido con la formación integral de niños, niñas, jóvenes y adultos a través del Taekwondo.</p>
+          <p>Somos HIM-DO ACADEMY, un equipo deportivo comprometido con la formación integral de niños, niñas, jóvenes y adultos a través del Taekwondo.</p>
           <p>Creemos que el deporte es una herramienta poderosa para transformar vidas, construir valores y desarrollar personas capaces de afrontar los desafíos de la sociedad. Por ello, nuestra labor va más allá de enseñar técnicas, movimientos y estrategias de combate: buscamos formar seres humanos íntegros, seguros, disciplinados, respetuosos y perseverantes.</p>
           <p>Promovemos un entorno de aprendizaje donde cada deportista descubre sus capacidades, supera sus propios límites y aprende que el verdadero éxito no se mide únicamente en medallas, sino también en el carácter, las actitudes y las huellas positivas que deja en los demás.</p>
-          <p className="team-about-closing">En Team Taewoong Pomasqui formamos personas para la vida y deportistas para el futuro.</p>
+          <p className="team-about-closing">En HIM-DO ACADEMY formamos personas para la vida y deportistas para el futuro.</p>
         </div>
       </article>
       <div className="team-principles-grid">
         <article className="team-principle-card"><span className="eyebrow">Nuestra misión</span><h2>Formación integral a través del Taekwondo.</h2><p>Contribuir a la formación integral de seres humanos a través del Taekwondo, utilizando el deporte como una herramienta educativa para desarrollar valores, habilidades y capacidades físicas, técnicas y emocionales.</p><p>Nos comprometemos a brindar una formación deportiva de calidad, basada en el respeto, la disciplina, la perseverancia, la integridad y el espíritu de superación, formando deportistas capaces de alcanzar sus metas, afrontar desafíos y convertirse en agentes positivos de cambio dentro de su entorno y la sociedad.</p></article>
-        <article className="team-principle-card team-vision-card"><span className="eyebrow">Nuestra visión</span><h2>Un referente formativo y competitivo.</h2><p>Ser un equipo deportivo referente en el ámbito formativo y competitivo, reconocido por su compromiso con la formación humana y el desarrollo integral de sus deportistas.</p><p>Aspiramos a construir una comunidad deportiva sólida, donde el Taekwondo sea un camino de transformación personal, excelencia deportiva y crecimiento colectivo; formando generaciones de personas con valores, líderes dentro y fuera del dojang y deportistas preparados para representar con orgullo a Team Taewoong Pomasqui en escenarios locales, nacionales e internacionales.</p></article>
+        <article className="team-principle-card team-vision-card"><span className="eyebrow">Nuestra visión</span><h2>Un referente formativo y competitivo.</h2><p>Ser un equipo deportivo referente en el ámbito formativo y competitivo, reconocido por su compromiso con la formación humana y el desarrollo integral de sus deportistas.</p><p>Aspiramos a construir una comunidad deportiva sólida, donde el Taekwondo sea un camino de transformación personal, excelencia deportiva y crecimiento colectivo; formando generaciones de personas con valores, líderes dentro y fuera del dojang y deportistas preparados para representar con orgullo a HIM-DO ACADEMY en escenarios locales, nacionales e internacionales.</p></article>
       </div>
-      <section className="team-philosophy"><span className="eyebrow">Nuestra filosofía</span><h2>Más que formar deportistas,<br /><em>formamos seres humanos.</em></h2><p>El verdadero triunfo comienza en la persona.</p><span className="team-philosophy-note">Creemos en un Taekwondo que educa, transforma, fortalece y prepara para la vida.</span><strong>TEAM TAEWOONG POMASQUI</strong><small>Formación para la vida · Excelencia deportiva</small></section>
+      <section className="team-philosophy"><span className="eyebrow">Nuestra filosofía</span><h2>Más que formar deportistas,<br /><em>formamos seres humanos.</em></h2><p>El verdadero triunfo comienza en la persona.</p><span className="team-philosophy-note">Creemos en un Taekwondo que educa, transforma, fortalece y prepara para la vida.</span><strong>HIM-DO ACADEMY</strong><small>Formación para la vida · Excelencia deportiva</small></section>
     </section>
   </main>;
 }
@@ -222,7 +222,7 @@ function FeesPage() {
       <article className="fee-card"><span className="fee-label">Una sola vez al ingresar</span><h2>Matrícula</h2><div className="fee-price">$10</div><p>Corresponde al proceso de inscripción y reserva del cupo dentro del grupo.</p><ul className="check-list">{enrollmentIncludes.map((item) => <li key={item}>{item}</li>)}</ul><p className="fee-note">Se paga una sola vez al ingresar. Si el alumno se retira por más de 6 meses, deberá matricularse nuevamente y pagar el valor correspondiente.</p></article>
       <article className="fee-card fee-card-primary"><span className="fee-label">Programa mensual</span><h2>Pensión</h2><div className="fee-price">$30<small> / mes</small></div><p>La pensión mensual reserva el cupo y cubre la planificación del programa de entrenamiento.</p><ul className="check-list"><li>Cancelación dentro de los primeros días de cada mes.</li><li>La mensualidad no depende del número exacto de clases asistidas.</li><li>Las inasistencias personales no generan descuentos ni devoluciones.</li></ul><p className="fee-note">Una ausencia prolongada por una situación justificada podrá evaluarse de manera particular.</p></article>
     </div>
-    <div className="uniform-panel"><div><span className="eyebrow">Uniforme e identidad</span><h2>Entrena con el uniforme Taewoong.</h2><p>Durante las primeras clases puedes asistir con ropa deportiva cómoda mientras te adaptas al entrenamiento.</p></div><div className="uniform-prices"><div><span>Dobok Taewoong</span><strong>Desde $45</strong><small>El costo varía según la calidad y la talla.</small></div><div><span>Camiseta oficial</span><strong>$12</strong></div></div></div>
+    <div className="uniform-panel"><div><span className="eyebrow">Uniforme e identidad</span><h2>Entrena con el uniforme HIM-DO ACADEMY.</h2><p>Durante las primeras clases puedes asistir con ropa deportiva cómoda mientras te adaptas al entrenamiento.</p></div><div className="uniform-prices"><div><span>Dobok HIM-DO ACADEMY</span><strong>Desde $45</strong><small>El costo varía según la calidad y la talla.</small></div><div><span>Camiseta oficial</span><strong>$12</strong></div></div></div>
     <div className="benefits-heading"><div className="eyebrow">Beneficios para crecer juntos</div><h2>Entrenar en familia también suma.</h2><p>Consulta qué beneficio aplica a tu familia o grupo.</p></div>
     <div className="benefits-grid">
       <article className="benefit-card"><span className="benefit-number">01</span><h3>Da tu primer paso</h3><p>Beneficio para alumnos nuevos referidos.</p><strong>Matrícula $5</strong><small>O descuento en uniforme. Pensión: $30.</small></article>
@@ -234,12 +234,12 @@ function FeesPage() {
 }
 
 function PoliciesPage() {
-  return <main className="inner-page"><section className="policy-section"><PageIntro eyebrow="Información para las familias" title="Políticas del Club Taewoong." text="Un proceso claro, cuidado y compartido para cada estudiante y su familia." />
+  return <main className="inner-page"><section className="policy-section"><PageIntro eyebrow="Información para las familias" title="Políticas del Club HIM-DO ACADEMY." text="Un proceso claro, cuidado y compartido para cada estudiante y su familia." />
     <div className="policy-list">
       <details className="policy-item"><summary>Exámenes y ascenso de cinturón<span>+</span></summary><div className="policy-content"><p>El ascenso forma parte del proceso formativo y depende del progreso, la asistencia, la disciplina y el dominio técnico del estudiante. Los exámenes se programan periódicamente y tienen un valor independiente de la pensión. El objetivo es demostrar que cada estudiante está preparado para avanzar, no solo cambiar el color del cinturón.</p></div></details>
       <details className="policy-item"><summary>Competencias y actividades<span>+</span></summary><div className="policy-content"><p>La participación en competencias, festivales, seminarios y actividades externas es voluntaria. Puede tener costos adicionales de inscripción, transporte, alimentación, implementos u otros. La participación competitiva dependerá del nivel, la preparación y las características de cada estudiante.</p></div></details>
       <details className="policy-item"><summary>Compromiso de las familias<span>+</span></summary><div className="policy-content"><p>El progreso de un estudiante también se fortalece con el acompañamiento de su familia. Les invitamos a apoyar el proceso respetando:</p><ul className="check-list">{familyCommitments.map((item) => <li key={item}>{item}</li>)}</ul></div></details>
-      <details className="policy-item"><summary>Privacidad, datos personales y uso de imagen<span>+</span></summary><div className="policy-content"><p><strong>Datos necesarios para ser miembro.</strong> Para inscribir y acompañar al deportista, Club Taewoong solicita los datos necesarios para el registro, la organización de su ficha, la planificación deportiva y la comunicación con el estudiante o su representante. Se utilizarán para la gestión de las actividades del club, se mantendrán protegidos y no se solicitarán datos que no sean necesarios para esos fines. Al iniciar la inscripción, las familias reciben este aviso sobre el tratamiento de sus datos.</p><p><strong>Fotografías y videos para redes o difusión pública.</strong> Publicar la imagen identificable de un estudiante en Instagram, la página web u otros materiales promocionales tiene una finalidad distinta a administrar su membresía. Por eso se solicita una autorización expresa, específica e informada. La inscripción no implica por sí sola permiso para publicar imágenes, y no autorizar no impide pertenecer al club. En el caso de niños, niñas y adolescentes, se recabará la autorización de su representante legal y se respetará el interés del deportista.</p><p>La persona autorizante puede solicitar que se deje de usar su imagen en publicaciones futuras y ejercer sus derechos sobre sus datos escribiendo al Club Taewoong por <a href="https://wa.me/593997984504" target="_blank" rel="noreferrer">WhatsApp</a>.</p></div></details>
+      <details className="policy-item"><summary>Privacidad, datos personales y uso de imagen<span>+</span></summary><div className="policy-content"><p><strong>Datos necesarios para ser miembro.</strong> Para inscribir y acompañar al deportista, Club HIM-DO ACADEMY solicita los datos necesarios para el registro, la organización de su ficha, la planificación deportiva y la comunicación con el estudiante o su representante. Se utilizarán para la gestión de las actividades del club, se mantendrán protegidos y no se solicitarán datos que no sean necesarios para esos fines. Al iniciar la inscripción, las familias reciben este aviso sobre el tratamiento de sus datos.</p><p><strong>Fotografías y videos para redes o difusión pública.</strong> Publicar la imagen identificable de un estudiante en Instagram, la página web u otros materiales promocionales tiene una finalidad distinta a administrar su membresía. Por eso se solicita una autorización expresa, específica e informada. La inscripción no implica por sí sola permiso para publicar imágenes, y no autorizar no impide pertenecer al club. En el caso de niños, niñas y adolescentes, se recabará la autorización de su representante legal y se respetará el interés del deportista.</p><p>La persona autorizante puede solicitar que se deje de usar su imagen en publicaciones futuras y ejercer sus derechos sobre sus datos escribiendo al Club HIM-DO ACADEMY por <a href="https://wa.me/593997984504" target="_blank" rel="noreferrer">WhatsApp</a>.</p></div></details>
     </div>
   </section></main>;
 }

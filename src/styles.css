@@ -394,3 +394,27 @@ button.button{font-family:inherit;cursor:pointer}
 .team-about-page .page-intro{max-width:1040px;margin:0 auto 42px}.team-about-page .page-intro h1{max-width:100%;font-size:clamp(48px,7vw,82px)}.team-about-card{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(240px,.72fr) minmax(0,1.28fr);gap:clamp(28px,6vw,88px);align-items:center;padding:clamp(28px,5vw,68px);border:1px solid #dce5ef;border-radius:24px;background:linear-gradient(135deg,#fff 0%,#f4f8fc 100%);box-shadow:0 24px 70px #12233c12}.team-about-mark{min-height:320px;display:grid;place-items:center;border-radius:20px;background:radial-gradient(circle at 50% 40%,#294c74,#10213a 70%);overflow:hidden}.team-about-mark img{width:min(88%,380px);aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 18px 26px #0005)}.team-about-copy h2{font-size:clamp(32px,4.2vw,54px);line-height:1.08;margin:14px 0 24px}.team-about-copy p{color:#5d6d83;font-size:clamp(16px,1.45vw,19px);line-height:1.85;margin:0 0 17px}.team-about-copy p:last-child{margin-bottom:0}@media(max-width:760px){.team-about-page .page-intro{margin-bottom:28px}.team-about-card{grid-template-columns:1fr;gap:28px;padding:22px;border-radius:18px}.team-about-mark{min-height:230px}.team-about-mark img{width:min(65%,260px)}.team-about-copy h2{font-size:34px}.team-about-copy p{font-size:16px;line-height:1.75}}
 .home-hero .hero-badge{width:min(380px,90%);aspect-ratio:1;overflow:visible;display:grid;place-items:center}.home-hero .hero-logo{width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center}
 .team-about-closing{margin-top:24px!important;color:#183b63!important;font-weight:850}.team-principles-grid{max-width:1320px;margin:26px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.team-principle-card{padding:clamp(26px,4vw,46px);border:1px solid #dce5ef;border-radius:22px;background:#fff;box-shadow:0 18px 54px #12233c0b}.team-principle-card .eyebrow{color:#4387c8}.team-principle-card h2{font-size:clamp(27px,3vw,39px);line-height:1.12;margin:14px 0 20px}.team-principle-card p{color:#5d6d83;font-size:16px;line-height:1.8;margin:0 0 14px}.team-vision-card{background:linear-gradient(145deg,#12233c,#1e3a5d);border-color:#284b71}.team-vision-card h2{color:#fff}.team-vision-card p{color:#d1dced}.team-vision-card .eyebrow{color:#82bafa}.team-philosophy{max-width:1320px;margin:26px auto 0;padding:clamp(34px,6vw,78px) 24px;border-radius:24px;text-align:center;color:#fff;background:radial-gradient(ellipse at top right,#294d74,transparent 48%),linear-gradient(120deg,#101b2f,#183657)}.team-philosophy h2{color:#fff;font-size:clamp(36px,5vw,64px);line-height:1.08;margin:16px 0}.team-philosophy h2 em{color:#82bafa;font-style:normal}.team-philosophy>p{margin:0 0 10px;color:#f3c95c;text-transform:uppercase;font-weight:900;letter-spacing:.12em}.team-philosophy-note{display:block;color:#d1dced;font-size:17px;line-height:1.7}.team-philosophy>strong,.team-philosophy>small{display:block}.team-philosophy>strong{margin-top:34px;letter-spacing:.14em}.team-philosophy>small{margin-top:8px;color:#b9cee5}@media(max-width:760px){.team-principles-grid{grid-template-columns:1fr;gap:15px}.team-principle-card{padding:24px;border-radius:17px}.team-philosophy{padding:40px 20px;border-radius:18px}.team-philosophy h2{font-size:38px}}
+
+
+:root{--navy:#101f39;--red:#d4ab59;--gold:#e6bd70;--academy-blue:#19375c;--academy-gold:#d4ab59;--academy-gold-light:#f2d79a;background:#f7f6f2}
+.topbar,.site-header,.site-footer,footer{background:#101f39}
+.site-header{border-bottom:1px solid #d4ab5955}
+.brand-logo{background:#071a29;padding:0;border:1px solid #d4ab5980}
+.brand-copy strong{color:#f2d79a}
+.brand-copy small{color:#d9e1ed}
+.hero,.home-hero{background:radial-gradient(ellipse at 78% 40%,#25476d 0,transparent 43%),linear-gradient(115deg,#0b182d,#142b4b)}
+.home-hero .hero-badge{border-radius:14px;overflow:hidden;box-shadow:0 20px 55px #050d1d66;outline:1px solid #d4ab5955}
+.home-hero .hero-logo{object-fit:contain}
+.eyebrow,.hero h1 em,.nav-link.active{color:#e6bd70}
+.button-primary,.button-red{background:#d4ab59;border-color:#d4ab59;color:#101f39;box-shadow:0 8px 22px #d4ab5933}
+.button-primary:hover,.button-red:hover{background:#e6bd70;border-color:#e6bd70;color:#101f39}
+.trust{background:#d4ab59;color:#101f39}
+.gallery-arrow:hover,.gallery-lightbox-arrow:hover{background:#b58b3d;border-color:#b58b3d}
+.nav-link:hover,.text-link{color:#9b7027}
+.site-nav .nav-link:hover{color:#f2d79a}
+.site-nav .nav-link.active{color:#e6bd70}
+.page-intro h1,.team-about-copy h2,.home-cta h2{color:#142b49}
+.club-promise,.program-note,.home-cta{background:#f3eddf;border-color:#dfc99c}
+.team-vision-card,.team-philosophy{border-color:#d4ab5980}
+
+.team-principle-card .eyebrow,.team-philosophy h2 em,.team-vision-card .eyebrow{color:#d4ab59}
